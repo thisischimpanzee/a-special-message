@@ -26,6 +26,7 @@ body.dream-theme{background:#eee7ef;color:#805c65;min-height:100svh}
 .dream-theme .serif{color:#ad8198;text-shadow:1px 2px 0 #edd7dd,2px 4px 2px #9a77752b}.dream-theme .orange{color:#d5aa7c}
 .dream-theme .birthday-note{color:#94787e;font-size:13px;line-height:1.9}
 .dream-theme .gift-name{border-color:#cfb9b64d;justify-content:center;margin-top:25px;padding-top:22px}.dream-theme .gift-name .tiny{display:none}
+.dream-theme .pickup-info{display:flex;flex-direction:column;align-items:center;gap:7px;margin:18px auto 0;padding:15px 18px;max-width:340px;border:1px solid #dfc4b6;border-radius:16px;background:#fff7ebbd;box-shadow:1px 3px 0 #e4c7bc70;color:#98777d;font-size:12px;line-height:1.6}.dream-theme .pickup-info span{color:#ad8d99;font-size:11px;letter-spacing:1px}.dream-theme .pickup-info strong{font-size:15px;font-weight:500;color:#946b73}.dream-theme .pickup-info em{font-style:normal;color:#b18467}
 .dream-theme .gift-icon{background:#f4e4d2;color:#bb9370;border:1px solid #d4b38e;box-shadow:1px 3px 0 #d9c1ae}
 .dream-theme h2{font-size:20px;font-weight:400;color:#946b73}
 .dream-theme .personal-message{background:#fff7ebbd;border:1px solid #fff9ee;border-radius:22px 22px 6px 6px;box-shadow:2px 4px 0 #e4c7bc70,4px 7px 8px #a8849818;padding:20px 12px;color:#967881;line-height:2;font-size:13px;margin:22px 0}
