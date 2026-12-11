@@ -8,25 +8,23 @@
   <title>有一份消息，等你打开</title>
   <link rel="stylesheet" href="style.css?v=paper-gold-2">
   <link rel="stylesheet" href="paper.css?v=paper-gold-2">
-  <link rel="stylesheet" href="dream.css?v=dream-1">
+  <link rel="stylesheet" href="dream.css?v=dream-2">
 </head>
-<body class="intro-mode">
+<body class="intro-mode dream-theme">
   <div class="dream-scene" aria-hidden="true"></div>
   <div class="paper-scene" aria-hidden="true"></div>
   <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
   <header><a class="brand" href="./" aria-label="返回首页"><span class="brand-mark">✦</span> SOMEWHERE SPECIAL</a><span class="edition">ONLY FOR YOU · 001</span></header>
   <main>
     <section id="invitation" class="invitation" aria-labelledby="intro-title">
-      <div class="eyebrow">悄悄为你留的一份心意</div>
-      <h1 id="intro-title"><span class="headline-first">今天，</span><span class="headline-second">想给你一个小惊喜。</span></h1>
-      <p class="intro-copy">平淡日子里的温柔伏笔，拆开看看吧。</p>
-      <button id="open" class="envelope-button" aria-label="拆开看看">
-        <span class="envelope" aria-hidden="true"><span class="envelope-back"></span><span class="letter"></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="seal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5Q28 21 43 24Q28 27 24 43Q20 27 5 24Q20 21 24 5Z" fill="currentColor"/></svg></span></span>
-        <span class="open-label">拆开看看 <span aria-hidden="true">↗</span></span>
+      <h1 id="intro-title" class="sr-only">今天，想给你一个小惊喜。</h1>
+      <button id="open" class="artwork-button" aria-label="拆开看看">
+        <img class="dream-card" src="assets/dream-card.jpg" alt="悄悄为你留的一份心意。今天，想给你一个小惊喜。平淡日子里的温柔伏笔，拆开看看吧。拆开看看。" width="756" height="1344">
+        <span class="artwork-focus" aria-hidden="true"></span>
       </button>
     </section>
     <section id="surprise" class="surprise" hidden aria-labelledby="birthday-title">
-      <div class="reveal-top"><div class="eyebrow"><span></span> SURPRISE, IT'S YOUR DAY</div><div class="reveal-controls"><button id="music-toggle" class="text-button" aria-pressed="false" aria-label="播放生日音乐">♫ 音乐关</button><button id="replay" class="text-button">再看一次 ↺</button></div></div>
+      <div class="reveal-top"><div class="eyebrow">惊喜，为你揭晓</div><div class="reveal-controls"><button id="music-toggle" class="text-button" aria-pressed="false" aria-label="播放生日音乐">♫ 音乐关</button><button id="replay" class="text-button">再看一次 ↺</button></div></div>
       <div class="reveal-grid">
         <div class="birthday-copy"><p class="tiny">给我特别的朋友</p><h1 id="birthday-title" tabindex="-1">生日快乐<span class="orange">！</span><br><span class="serif">快乐，出发。</span></h1><p class="birthday-note">这次，送你一份能带你去更远地方的礼物。</p><div class="gift-name"><span class="gift-icon">↗</span><div><span class="tiny">YOUR NEW RIDE</span><h2>你的新座驾，来了。</h2></div></div><p id="personal-message" class="personal-message"></p><div class="signature">一路有风，也一路有我。<span id="sender"></span></div></div>
         <div class="gift-display"><div class="photo-wrap"><span class="photo-label">A LITTLE FREEDOM</span><img src="assets/scooter.png" alt="送给你的生日礼物：米白色、绿色点缀的电瓶车" width="591" height="571"><span class="photo-caption">下一站：所有想去的地方 ↗</span></div><div class="gift-footer"><span>一辆电瓶车<br><strong>和无数个值得期待的明天。</strong></span><span class="round-arrow" aria-hidden="true">↗</span></div></div>
@@ -36,7 +34,7 @@
   </main>
   <footer><span>MADE WITH A LITTLE LOVE</span><span>✦ &nbsp; 美好正在发生</span></footer>
   <canvas id="confetti" aria-hidden="true"></canvas>
-  <script src="script.js?v=dream-1"></script>
+  <script src="script.js?v=dream-2"></script>
 </body>
 </html>
 

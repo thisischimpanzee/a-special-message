@@ -1,29 +1,41 @@
-.dream-scene{display:none}
-body.intro-mode{color-scheme:light;background:#e9e4ed;color:#775a60;min-height:100svh}
-.intro-mode>header,.intro-mode>footer,.intro-mode>.paper-scene,.intro-mode>.ambient{display:none}
-.intro-mode .dream-scene{display:block;position:fixed;inset:0;width:min(100%,620px);margin:auto;background:#f7efe6 url('assets/dream-garden.svg') center / 100% 100% no-repeat;pointer-events:none;z-index:0;box-shadow:0 0 70px #af9cac35}
-.intro-mode main{max-width:620px;padding:0;margin:auto;min-height:100svh}
-.intro-mode .invitation{min-height:100svh;padding:clamp(90px,15svh,175px) 18px 100px;display:flex;align-items:center;flex-direction:column;justify-content:flex-start}
+/* 第一页直接使用用户提供的水彩纸雕成稿，文字与插画统一。 */
+:root{color-scheme:light;--bg:#f4edf0;--ink:#805c65;--muted:#a08089;--orange:#bf9c6d;--line:#d6b9b94d}
+body.dream-theme{background:#eee7ef;color:#805c65;min-height:100svh}
+.dream-theme>header,.dream-theme>footer,.dream-theme>.paper-scene,.dream-theme>.ambient{display:none}
+.dream-theme main{max-width:620px;padding:0;margin:auto;min-height:100svh}
+.dream-scene{position:fixed;inset:0;width:min(100%,620px);margin:auto;background:#f8f2e9 url('assets/dream-reveal.webp') center / 100% 100% no-repeat;pointer-events:none;z-index:0;box-shadow:0 0 60px #b5a2b629}
+.intro-mode .dream-scene{background:#f8f2e9}
+.intro-mode .invitation{padding:0;min-height:100svh;display:block;margin:0}
 .intro-mode .invitation::before,.intro-mode .invitation::after{display:none}
-.intro-mode .eyebrow{display:block;font-size:clamp(13px,3.6vw,21px);letter-spacing:.03em;color:#755a5b;text-shadow:0 1px 0 #fff9;line-height:1.5}
-.intro-mode h1{margin:clamp(28px,5svh,60px) 0 22px;width:100%;line-height:1.27;letter-spacing:.025em;font-family:"Songti SC","STSong","SimSun",serif;font-weight:600;text-shadow:1px 1px 0 #f8dfd0,2px 3px 0 #b9848b,3px 5px 0 #dfb8b5,5px 9px 5px #8b5a742b;color:#b47f89}
-.intro-mode .headline-first{display:block;font-size:clamp(48px,12vw,78px);color:#bb8d7e}
-.intro-mode .headline-second{display:block;font-size:clamp(27px,7.5vw,46px);margin-top:2px;white-space:nowrap}
-.intro-mode .intro-copy{font-size:clamp(11px,3.2vw,17px);line-height:1.8;margin:8px 0 0;color:#775b60;letter-spacing:0;white-space:nowrap}
-.intro-mode .envelope-button{margin:clamp(55px,10svh,110px) 0 0;padding:0;border:0;display:flex;flex-direction:column;align-items:center;gap:clamp(70px,13svh,140px);width:100%;color:#866259;background:none;cursor:pointer}
-.intro-mode .envelope{width:clamp(265px,72vw,425px);height:clamp(185px,50vw,295px);transform:rotate(-8deg);filter:drop-shadow(2px 3px 0 #d7b7a2) drop-shadow(4px 7px 0 #bc9f9944) drop-shadow(8px 15px 6px #795b6b40)}
-.intro-mode .envelope-button:hover .envelope{transform:rotate(-4deg) translateY(-5px)}
-.intro-mode .envelope-back{background:linear-gradient(145deg,#efdbc1,#ddc1b7 48%,#efdfc7);border-radius:3px;box-shadow:inset 0 0 0 1px #ffefdb}
-.intro-mode .letter{width:88%;height:86%;left:6%;top:-9px;background:#fff6e4;box-shadow:1px 2px 1px #bfa69a40;padding:0;transform:none}
-.intro-mode .envelope-front{background:radial-gradient(ellipse at 10% 30%,#edc1ce88,transparent 55%),linear-gradient(135deg,#f3e3cb,#f5e9d3 45%,#e3c5bb);border-radius:3px}
-.intro-mode .envelope-front:after{background:radial-gradient(ellipse at 20% 90%,#f0bbbf80,transparent 55%),linear-gradient(140deg,#faeed6,#f0dcc4);box-shadow:inset 0 -1px 0 #c5a796}
-.intro-mode .envelope-flap{background:radial-gradient(ellipse at 12% 25%,#efc4d8bb,transparent 55%),radial-gradient(ellipse at 90% 80%,#e9cd9e99,transparent 55%),linear-gradient(130deg,#dfd2ea,#f3e4d1 48%,#d0c4e3);clip-path:polygon(0 0,100% 0,98% 10%,93% 19%,55% 58%,50% 60%,45% 58%,7% 19%,2% 10%);filter:drop-shadow(0 4px 1px #91717a60)}
-.intro-mode .seal{left:calc(50% - 26px);top:calc(52% - 20px);width:54px;height:54px;transform:rotate(8deg);border-radius:46% 54% 43% 57% / 54% 43% 57% 46%;border:4px double #f7d88b;background:radial-gradient(circle at 30% 25%,#f6d487,#dba850 60%,#c18c3e);color:#ffe4a1;box-shadow:1px 2px 0 #b48136,3px 5px 0 #d0a063,5px 8px 4px #79503150}
-.intro-mode .seal svg{width:33px;height:33px;filter:drop-shadow(1px 2px 0 #b67d32)}
-.intro-mode .open-label{margin:0;display:flex;gap:14px;align-items:center;padding:11px 13px 11px 24px;border:2px solid #f7d0ba;border-radius:100px;background:linear-gradient(135deg,#fff2d9,#f6e7cc);box-shadow:0 0 0 4px #e8bdad88,2px 4px 0 #d7a99c,4px 7px 0 #b98c8566,6px 11px 5px #8c657433;font-size:clamp(18px,5vw,25px);font-weight:500;color:#8d665b;text-shadow:0 1px 0 #fff8}
-.intro-mode .open-label>span{width:31px;height:31px;border-radius:50%;background:#fff7e8;display:grid;place-items:center;color:#9f7b5d;font-size:23px;box-shadow:1px 2px 0 #d7bea3}
-.intro-mode button:focus-visible{outline:2px solid #b17c98;outline-offset:12px}
-.intro-mode .opening .envelope-flap{transform:rotateX(180deg)}
-.intro-mode .opening .letter{transform:translateY(-45px)}
-@media(max-height:740px){.intro-mode .invitation{padding-top:12svh;padding-bottom:75px}.intro-mode h1{margin-top:25px;margin-bottom:14px}.intro-mode .envelope-button{margin-top:7svh;gap:10svh}.intro-mode .envelope{width:65vw;max-width:330px;height:45vw;max-height:230px}}
-@media(min-width:701px){.intro-mode .invitation{padding-top:12svh}.intro-mode .headline-first{font-size:70px}.intro-mode .headline-second{font-size:43px}.intro-mode .envelope-button{margin-top:7svh;gap:9svh}.intro-mode .envelope{width:360px;height:250px}.intro-mode .eyebrow{font-size:18px}.intro-mode .intro-copy{font-size:16px}}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.artwork-button{position:relative;display:block;width:100%;padding:0;margin:0;border:0;background:#f8f2e9;cursor:pointer;line-height:0;min-height:100svh}
+.dream-card{display:block;width:100%;height:auto;min-height:100svh;object-fit:fill}
+.artwork-focus{position:absolute;left:31%;top:81%;width:38%;height:8%;border-radius:100px;pointer-events:none}
+.artwork-button:focus-visible{outline:none}.artwork-button:focus-visible .artwork-focus{outline:3px solid #ba8d6b;outline-offset:5px}
+.artwork-button:active .dream-card{filter:brightness(1.03)}.opening{animation:referenceOpen .8s ease-out forwards!important}
+@keyframes referenceOpen{0%{opacity:1}80%{opacity:1;transform:scale(1.015)}100%{opacity:0;transform:scale(1.025)}}
+/* 第二页沿用参考图的真实花枝与水彩边缘，卡片采用同色纸张投影。 */
+.dream-theme .surprise{margin:0;padding:45px 32px 125px;border:0;border-radius:0;box-shadow:none;background:transparent;min-height:100svh}
+.dream-theme .reveal-top{gap:12px;flex-wrap:wrap;justify-content:center;margin:0 auto 28px}
+.dream-theme .reveal-top .eyebrow{color:#a88179;font-size:12px;letter-spacing:2px}
+.dream-theme .reveal-controls{gap:8px;justify-content:center}
+.dream-theme .text-button{color:#987467;background:#fff5e4d9;border:1px solid #dfbfa8;border-radius:100px;padding:8px 12px;box-shadow:1px 3px 0 #d9b7b178;font-size:11px}
+.dream-theme .text-button:hover{background:#ffe8dd}.dream-theme .reveal-grid{display:grid;grid-template-columns:1fr;gap:30px;padding:0}
+.dream-theme .birthday-copy{text-align:center}.dream-theme .birthday-copy>.tiny{color:#ad8895;font-size:12px;letter-spacing:1px}
+.dream-theme .birthday-copy h1{font-family:"Songti SC","SimSun",serif;font-size:44px;line-height:1.35;letter-spacing:1px;font-weight:500;color:#b88184;text-shadow:1px 2px 0 #e9c8bf,2px 4px 2px #9a77752b;margin:20px 0}
+.dream-theme .serif{color:#ad8198;text-shadow:1px 2px 0 #edd7dd,2px 4px 2px #9a77752b}.dream-theme .orange{color:#d5aa7c}
+.dream-theme .birthday-note{color:#94787e;font-size:13px;line-height:1.9}
+.dream-theme .gift-name{border-color:#cfb9b64d;justify-content:center;margin-top:25px;padding-top:22px}.dream-theme .gift-name .tiny{display:none}
+.dream-theme .gift-icon{background:#f4e4d2;color:#bb9370;border:1px solid #d4b38e;box-shadow:1px 3px 0 #d9c1ae}
+.dream-theme h2{font-size:20px;font-weight:400;color:#946b73}
+.dream-theme .personal-message{background:#fff7ebbd;border:1px solid #fff9ee;border-radius:22px 22px 6px 6px;box-shadow:2px 4px 0 #e4c7bc70,4px 7px 8px #a8849818;padding:20px 12px;color:#967881;line-height:2;font-size:13px;margin:22px 0}
+.dream-theme .signature{color:#ab7f89;font-size:15px;line-height:1.9}.dream-theme .signature span{color:#b0939b;font-size:11px;margin-top:5px}
+.dream-theme .gift-display{width:90%;max-width:390px;margin:auto;transform:rotate(-3deg)}
+.dream-theme .photo-wrap{background:#f4dfc7;border:9px solid #fff3de;box-shadow:2px 4px 0 #d6b49d,4px 8px 0 #e4c9cc,8px 14px 10px #8b687b2e;border-radius:95px 95px 4px 4px;padding-top:12px}
+.dream-theme .photo-label{display:none}.dream-theme .photo-caption{font-size:10px;color:#fff5e5;bottom:12px;left:12px}
+.dream-theme .gift-footer{color:#aa8691;font-size:11px}.dream-theme .gift-footer strong{color:#947079}.dream-theme .round-arrow{color:#aa886c;background:#fff1d8;border-color:#dcc19c;box-shadow:1px 3px 0 #d8bfa8}
+.dream-theme .wishes{border-color:#ccb2b64d;margin-top:35px;padding-top:25px;gap:12px}.dream-theme .wishes>span:first-child{color:#ad8d99}.dream-theme .wishes p{color:#a77e8c;font-size:18px}.dream-theme .wish-star{color:#d8b279;text-shadow:1px 2px 0 #f8e4b6;font-size:28px}
+.dream-theme button:focus-visible{outline:2px solid #a683ad;outline-offset:6px}
+@media(min-width:701px){.dream-card{height:auto;min-height:0}.artwork-button{min-height:0}.dream-theme main{box-shadow:0 0 60px #b5a2b629}.dream-theme .surprise{padding-top:65px}.dream-theme .birthday-copy h1{font-size:50px}}
+@media(max-width:360px){.dream-theme .surprise{padding-left:24px;padding-right:24px}.dream-theme .birthday-copy h1{font-size:39px}.dream-theme .wishes p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.opening{animation:none!important}}

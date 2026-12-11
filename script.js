@@ -27,7 +27,7 @@ openButton.addEventListener('click', () => {
     invitation.hidden = true;
     surprise.hidden = false;
     document.body.classList.remove('intro-mode');
-    document.querySelector('meta[name="theme-color"]').content = '#21172f';
+    document.querySelector('meta[name="theme-color"]').content = '#ece5ef';
     document.title = '生日快乐，快乐出发！';
     window.scrollTo({top: 0, behavior: 'instant'});
     document.getElementById('birthday-title').focus({preventScroll: true});
