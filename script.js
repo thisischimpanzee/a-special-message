@@ -26,6 +26,8 @@ openButton.addEventListener('click', () => {
   window.setTimeout(() => {
     invitation.hidden = true;
     surprise.hidden = false;
+    document.body.classList.remove('intro-mode');
+    document.querySelector('meta[name="theme-color"]').content = '#21172f';
     document.title = '生日快乐，快乐出发！';
     window.scrollTo({top: 0, behavior: 'instant'});
     document.getElementById('birthday-title').focus({preventScroll: true});
@@ -39,6 +41,8 @@ document.getElementById('replay').addEventListener('click', () => {
   ctx?.clearRect(0, 0, canvas.width, canvas.height);
   surprise.hidden = true;
   invitation.hidden = false;
+  document.body.classList.add('intro-mode');
+  document.querySelector('meta[name="theme-color"]').content = '#ece5ef';
   invitation.classList.remove('opening');
   opening = false;
   openButton.disabled = false;
